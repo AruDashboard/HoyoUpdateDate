@@ -665,7 +665,13 @@ const UPDATE_DATES: UpdateCalendar = {
       date: '2026-12-04',
       game: '星布谷地',
       image: 'images/petit_planet/1.0.avif',
-      text: '1.0 - 公测',
+      text: '1.0 - 欢迎你，种星人',
+    },
+    {
+      date: '2026-12-16',
+      game: '原神',
+      image: 'images/genshin/7.3.avif',
+      text: '7.3 - 她所眷爱的世界',
     },
   ],
 };
