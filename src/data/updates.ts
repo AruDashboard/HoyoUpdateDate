@@ -665,13 +665,19 @@ const UPDATE_DATES: UpdateCalendar = {
       date: '2026-12-04',
       game: '星布谷地',
       image: 'images/petit_planet/1.0.avif',
-      text: '1.0 - 欢迎你，种星人',
+      text: '1.0 - 沐雪季',
     },
     {
       date: '2026-12-16',
       game: '原神',
       image: 'images/genshin/7.3.avif',
       text: '7.3 - 她所眷爱的世界',
+    },
+    {
+      date: '2026-12-23',
+      game: '崩坏：星穹铁道',
+      image: 'images/starrail/4.8.avif',
+      text: '4.8 - 来自胶卷的旅客',
     },
   ],
 };
