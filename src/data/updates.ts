@@ -679,6 +679,12 @@ const UPDATE_DATES: UpdateCalendar = {
       image: 'images/starrail/4.8.avif',
       text: '4.8 - 来自胶卷的旅客',
     },
+    {
+      date: '2027-01-13',
+      game: '绝区零',
+      image: 'images/zzz/3.5.avif',
+      text: '3.5 - 在我们的时代里',
+    },
   ],
 };
 export default UPDATE_DATES;
